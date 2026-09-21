@@ -3,8 +3,8 @@
 Calixto System's optimal System-on-Modules (SOMs) serve as the ideal "brain" for customer product development. The careful selection of processors, the availability of extensive interfaces, and an optimized design contribute to the scalability and affordability of our SOMs.
 - - -
 This Wiki Page will guide you through the following:
-- Creating an image on the Yocto build system
-- Booting the image from different interfaces such as SPI FLASH, SD card, or eMMC
+- Creating applications on the Zephyr Project build system
+- Booting the image from different interfaces such as QSPI FLASH, UART, USB
 - Building applications for the Calixto SOM
 
 
@@ -17,5 +17,5 @@ Visit the website to explore all the features of our products:
 
  
 Visit the wiki for more information:
-- [Calixto Yocto BSP Wiki](https://bitbucket.org/calixtolinuxplatform/meta-calixto/wiki/Home)
+- [Calixto Zephyr Wiki](https://bitbucket.org/calixtolinuxplatform/meta-calixto/wiki/Home)
 
